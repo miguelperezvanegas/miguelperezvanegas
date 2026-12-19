@@ -12,14 +12,23 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="middle">
       <a href="https://icollect.me">
         <img src="https://raw.githubusercontent.com/miguelperezvanegas/Icollect.me/main/.github/assets/banner.jpg" alt="iCollect.me — AI Diecast Collector Web App" width="100%" />
       </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://kocomotion-studio.web.app">
+        <img src="https://raw.githubusercontent.com/miguelperezvanegas/KocoMotion-releases/main/assets/banner.png" alt="KocoMotion Studio Pro — Still-Image Animation Studio" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center">🏎️ iCollect.me</h3>
       <p align="center">
         <a href="https://icollect.me"><img src="https://img.shields.io/badge/Launch_Web_App-icollect.me-10b981?style=for-the-badge" alt="Launch iCollect.me" /></a>
-        <a href="https://github.com/miguelperezvanegas/Icollect.me"><img src="https://img.shields.io/badge/Portal-GitHub-18181b?style=for-the-badge&logo=github" alt="iCollect.me Hub" /></a>
+        <a href="https://github.com/miguelperezvanegas/Icollect.me/releases/latest"><img src="https://img.shields.io/badge/Releases-GitHub-f59e0b?style=for-the-badge&logo=github" alt="iCollect.me Releases" /></a>
       </p>
       <p>
         <strong>AI-powered Hot Wheels & diecast collector Web App (PWA).</strong> Scan blisters with AI vision, detect existing variants in your private digital garage, browse a curated 3D Studio catalog, and trade safely with built-in atomic escrow.
@@ -31,9 +40,6 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kocomotion-studio.web.app">
-        <img src="https://raw.githubusercontent.com/miguelperezvanegas/KocoMotion-releases/main/assets/banner.png" alt="KocoMotion Studio Pro — Still-Image Animation Studio" width="100%" />
-      </a>
       <h3 align="center">🎬 KocoMotion Studio Pro</h3>
       <p align="center">
         <a href="https://kocomotion-studio.web.app"><img src="https://img.shields.io/badge/Website-kocomotion--studio.web.app-e11d48?style=for-the-badge" alt="KocoMotion Website" /></a>
@@ -65,3 +71,4 @@
   <a href="https://icollect.me">iCollect.me</a> &nbsp;·&nbsp;
   <a href="https://kocomotion-studio.web.app">KocoMotion Studio Pro</a>
 </p>
+
