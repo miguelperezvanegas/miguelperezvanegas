@@ -13,6 +13,24 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#español">
+        <img src="https://raw.githubusercontent.com/miguelperezvanegas/KocoVideo-releases/59e7d0c76950c42d6dcb034075d9177765732eaa/assets/kocovideo-banner.png" alt="KocoVideo, editor de video de escritorio" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="middle">
+      <h3>KocoVideo</h3>
+      <p><strong>Editor de video multipista para Windows x64.</strong> Edita clips, aplica efectos y transiciones, corrige el color con KocoLUT y mezcla audio con separación de pistas sin conexión.</p>
+      <p>
+        <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#downloads"><img src="https://img.shields.io/badge/Descargas-Windows%20x64-96512E?style=for-the-badge&amp;labelColor=303033" alt="Descargar KocoVideo para Windows x64" /></a>
+        <a href="https://github.com/miguelperezvanegas/KocoVideo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/miguelperezvanegas/KocoVideo-releases?style=for-the-badge&amp;display_name=tag&amp;label=Versi%C3%B3n&amp;labelColor=303033&amp;color=744631" alt="Última versión de KocoVideo" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
       <a href="https://icollect.me">
         <img src="https://raw.githubusercontent.com/miguelperezvanegas/Icollect.me/main/.github/assets/banner.jpg" alt="iCollect.me — App Web con IA para coleccionistas" width="100%" />
       </a>
@@ -69,6 +87,7 @@
 
 <p align="center">
   <a href="https://icollect.me">iCollect.me</a> &nbsp;·&nbsp;
-  <a href="https://kocomotion-studio.web.app">KocoMotion Studio Pro</a>
+  <a href="https://kocomotion-studio.web.app">KocoMotion Studio Pro</a> &nbsp;·&nbsp;
+  <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#español">KocoVideo</a>
 </p>
 

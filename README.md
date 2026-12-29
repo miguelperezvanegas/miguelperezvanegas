@@ -13,6 +13,24 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#readme">
+        <img src="https://raw.githubusercontent.com/miguelperezvanegas/KocoVideo-releases/59e7d0c76950c42d6dcb034075d9177765732eaa/assets/kocovideo-banner.png" alt="KocoVideo desktop video editor" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="middle">
+      <h3>KocoVideo</h3>
+      <p><strong>Multitrack video editor for Windows x64.</strong> Edit footage, apply effects and transitions, grade color with KocoLUT, and mix audio with offline stem separation.</p>
+      <p>
+        <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#downloads"><img src="https://img.shields.io/badge/Download-Windows%20x64-96512E?style=for-the-badge&amp;labelColor=303033" alt="Download KocoVideo for Windows x64" /></a>
+        <a href="https://github.com/miguelperezvanegas/KocoVideo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/miguelperezvanegas/KocoVideo-releases?style=for-the-badge&amp;display_name=tag&amp;label=Release&amp;labelColor=303033&amp;color=744631" alt="Latest KocoVideo release" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
       <a href="https://icollect.me">
         <img src="https://raw.githubusercontent.com/miguelperezvanegas/Icollect.me/main/.github/assets/banner.jpg" alt="iCollect.me — AI Diecast Collector Web App" width="100%" />
       </a>
@@ -69,6 +87,7 @@
 
 <p align="center">
   <a href="https://icollect.me">iCollect.me</a> &nbsp;·&nbsp;
-  <a href="https://kocomotion-studio.web.app">KocoMotion Studio Pro</a>
+  <a href="https://kocomotion-studio.web.app">KocoMotion Studio Pro</a> &nbsp;·&nbsp;
+  <a href="https://github.com/miguelperezvanegas/KocoVideo-releases#readme">KocoVideo</a>
 </p>
 
